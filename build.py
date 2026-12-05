@@ -229,6 +229,8 @@ def render_body(body, prefix, title, full=()):
         if chunk.startswith("#"):
             items.append({"k": "head", "text": chunk.lstrip("#").strip()})
             continue
+        # "2009. Text" would otherwise become a numbered list starting at 2009
+        chunk = re.sub(r"^(\d{3,4})\. ", r"\1\\. ", chunk, flags=re.M)
         html_ = markdown.markdown(chunk, extensions=["extra", "sane_lists"])
         items.append({"k": "text", "html": html_, "len": len(chunk)})
 
@@ -480,7 +482,7 @@ def subscribe():
 
 
 def foot(prefix):
-    return (f'{subscribe()}<footer class="foot mono"><span>{SITE_TITLE} by {DOMAIN} · photo stories by {esc(AUTHOR)}</span>'
+    return (f'{subscribe()}<footer class="foot mono">'
             f'<span class="links"><a href="{href(prefix + "about/")}">about</a><a href="{prefix}feed.xml">rss</a></span></footer>')
 
 

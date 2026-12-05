@@ -234,3 +234,4 @@ html.sheet-open article .story,html.sheet-open .next{display:none}
   .tile .title{font-size:15px}
   .tile .place,.tile .meta{grid-column:1}
 }
+.foot{justify-content:flex-end}

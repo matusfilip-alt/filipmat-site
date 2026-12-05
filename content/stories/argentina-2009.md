@@ -37,7 +37,7 @@ On the first day we accidentally ended up in the middle of a huge crowd protesti
 
 After a while I found myself standing at a steel barrier, looking into the eyes of a cop in full riot gear. I was shocked. Slowly I turned around, and behind me were hundreds of people protesting against the government. Fires, signs, people in masks. Not an experience you want on your first day.
 
-But we survived. We made it back to the street where it all started, jumped into a taxi and went back to the hotel.
+But we survived. We made it back to the street where it all started, jumped into a taxi and went back to the hotel. Later that evening, we made it to the bookstore after all.
 
 ![Glass office tower reflecting clouds](/media/argentina-2009/argentina-20.jpg)
 
@@ -79,7 +79,7 @@ Even before we got on that bloody bus, we had a nice chat with two police office
 
 ![Dramatic sunset with dark clouds over the pampas](/media/argentina-2009/argentina-61.jpg)
 
-Santa Rosa was the opposite. In the middle of nowhere, calm, great food, and "mind the gas" signs everywhere. It is the capital of La Pampa province, founded in 1892 by Tomás Mason on the western edge of the Pampas, and today around 100,000 people live there.
+Santa Rosa was the opposite. In the middle of nowhere, calm, great food, and signs everywhere warning about gas in the ground. In some places you should not even dig with a shovel, or you might cause an explosion. It is the capital of La Pampa province, founded in 1892 by Tomás Mason on the western edge of the Pampas, and today around 100,000 people live there.
 
 Hotel Cuprum was full of cuprum, and we spent our days discovering the area and enjoying the friendly locals. One thing that stunned me: when you want to sell your car, you just put a big bottle of water on the roof, and the price and your phone number behind the windscreen. Interesting.
 
@@ -185,7 +185,7 @@ On the last day of our trip we decided to visit La Boca, the old port district w
 
 Oh, we were wrong again.
 
-That day was the big football match, the Superclásico between Boca Juniors and River Plate. And they do not like each other. Burned-out buses without windows were carrying the fans, the military was securing the streets, and we were happily walking right next to the stadium.
+That day was the big football match, the Superclásico between Boca Juniors and River Plate. And they do not like each other. Burned-out buses without windows were carrying the fans, the military was securing the streets, and we were happily walking right next to River Plate's stadium, El Monumental.
 
 Around one of the corners, two guys in hoodies popped up with guns in their hands and took almost everything we had.
 
@@ -200,7 +200,3 @@ The receptionist made us the same offer as the police: for some money, she could
 ![Passport page with Argentine entry stamps](/media/argentina-2009/argentina-01.jpg)
 
 But, lesson learned. Never again will I travel to South America without a local who can guide me through the mess.
-
-![Statue in front of a white domed cathedral](/media/argentina-2009/argentina-72.jpg)
-
-![Statue on a pillar in front of a domed cathedral](/media/argentina-2009/argentina-73.jpg)
