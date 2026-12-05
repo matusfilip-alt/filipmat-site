@@ -536,7 +536,7 @@ def build_home(stories):
             w, path = c["files"][0]
             h = round(c["h"] * w / c["w"])
             srcset = ", ".join(f"{p} {fw}w" for fw, p in c["files"])
-            img = (f'<img src="{path}" srcset="{srcset}" sizes="(min-width:900px) 360px, 50vw" '
+            img = (f'<img src="{path}" srcset="{srcset}" sizes="(min-width:1100px) 300px, (min-width:760px) 33vw, 50vw" '
                    f'width="{w}" height="{h}" alt="{esc(s["title"])}" loading="lazy">')
         else:
             img = '<img alt="">'
@@ -566,7 +566,8 @@ def build_home(stories):
     }
     og_image = abs_url(share_image(stories[0]["cover"])) if stories and stories[0]["cover"] else None
     write("index.html", page(f"{SITE_TITLE} by {DOMAIN} - photo stories by {AUTHOR}", main, desc=SITE_DESC,
-                             canonical=SITE_URL + "/", image=og_image, data=data))
+                             canonical=SITE_URL + "/", image=og_image, data=data,
+                             scripts=f'<script src="home.js?v={asset_v("home.js")}" defer></script>'))
 
 
 def build_about(stories):
