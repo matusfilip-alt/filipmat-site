@@ -7,7 +7,7 @@ details: "Olympus E-P1"
 cover: /media/argentina-2009/argentina-08.jpg
 summary: "Two weeks in Argentina on a business trip in October 2009: Buenos Aires, its cathedral, the El Ateneo bookshop and the port, then a nine hour bus ride to Santa Rosa in the pampas."
 ---
-A business trip ended by a hijack? Let's go!
+A business trip that ended with us being held up at gunpoint.
 
 ![Mural of horsemen and a city painted on a wall behind a traffic light](/media/argentina-2009/argentina-08.jpg)
 
