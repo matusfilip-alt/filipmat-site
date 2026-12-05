@@ -235,3 +235,7 @@ html.sheet-open article .story,html.sheet-open .next{display:none}
   .tile .place,.tile .meta{grid-column:1}
 }
 .foot{justify-content:flex-end}
+
+/* story section headings: same typewriter font as the text, no dash */
+.b-head h2{font:400 19px/1.35 var(--story);letter-spacing:0;text-transform:none;color:var(--ink)}
+.b-head h2::before{content:none}
