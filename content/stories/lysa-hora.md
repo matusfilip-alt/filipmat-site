@@ -1,7 +1,7 @@
 ---
 title: "where locals climb before breakfast"
 date: 2026-11-26
-published: 2026-12-05
+published: "2026-12-05T20:40"
 place: "Lysá hora, Czech Republic"
 details: "Sony RX100 Mark I"
 cover: /media/lysa-hora/descent.jpg

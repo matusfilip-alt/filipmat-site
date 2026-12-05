@@ -78,6 +78,19 @@ def parse(path):
     return (yaml.safe_load(m.group(1)) or {}), m.group(2)
 
 
+def to_moment(value):
+    """Full publish moment for ordering stories published on the same day."""
+    if isinstance(value, datetime):
+        return value.replace(tzinfo=None)
+    if isinstance(value, str):
+        try:
+            return datetime.fromisoformat(value.strip())
+        except ValueError:
+            pass
+    d = to_date(value)
+    return datetime(d.year, d.month, d.day) if d != date.min else datetime.min
+
+
 def to_date(value):
     if isinstance(value, datetime):
         return value.date()
@@ -427,11 +440,12 @@ def load_stories():
             "slug": slug, "title": title, "date": to_date(meta.get("date")),
             # when it went online; sorts the home page and gives the story its number
             "published": to_date(meta.get("published") or meta.get("date")),
+            "pub_at": to_moment(meta.get("published") or meta.get("date")),
             "html": content, "photos": photos, "cover": cover,
             "details": details, "place": place, "text": text, "desc": desc,
             "url": abs_url(slug + "/"),
         })
-    stories.sort(key=lambda s: (s["published"], s["date"]), reverse=True)
+    stories.sort(key=lambda s: (s["pub_at"], s["date"]), reverse=True)
     return stories
 
 
@@ -471,7 +485,7 @@ def foot(prefix):
 
 
 def number(stories):
-    for i, s in enumerate(sorted(stories, key=lambda s: (s["published"], s["date"]))):
+    for i, s in enumerate(sorted(stories, key=lambda s: (s["pub_at"], s["date"]))):
         s["no"] = f"{i + 1:02d}"
 
 
