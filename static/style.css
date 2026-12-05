@@ -204,3 +204,9 @@ html.sheet-open article .story,html.sheet-open .next{display:none}
 
 /* home: location under the title */
 .tile .place{grid-column:2;margin-top:2px;color:#555}
+
+/* story: lists */
+.t ul{font:400 15px/1.75 var(--story);color:var(--story-ink);margin:0 0 1em;padding-left:1.2em;max-width:36em}
+.t li{margin:0 0 .7em}
+.t li::marker{color:var(--mute)}
+.t strong{font-weight:400;color:var(--ink)}
