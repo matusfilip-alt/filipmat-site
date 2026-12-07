@@ -27,7 +27,7 @@ As usual, it was not meant to be a solo trip. But after some chatting in our gro
 
 ![Cornfield with mountains in the distance](/media/solo/solo-20.jpg)
 
-A few hundred kilometres through the Czech Republic and Slovakia, and I ended up at the starting point: Šahy, the Slovak town right on the Hungarian border, called Ipolyság in Hungarian.
+A few hundred kilometres through the Czech Republic and Slovakia, and I ended up at the starting point: Šahy, the Slovak town right on the Hungarian border, called Ipolyság in Hungarian. I even crossed into Hungary for a moment, just to say I had been there.
 
 I saw crazy buildings along the way: brutalism and the marks of socialist ideology, right in the middle of nature. I saw villages with houses stacked with trash up to the second floor, and places where you are scared to stop for a break.
 
