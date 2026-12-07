@@ -1,5 +1,6 @@
-/* Home grid on phones (no hover): the cover nearest the middle of the screen
-   shows its story details while scrolling. A tap always opens the story. */
+/* Home grid on phones (no hover): as you scroll, the row nearest the middle of
+   the screen shows one story's details. Rows alternate between columns
+   (left, right, left...) so both sides get their turn. A tap opens the story. */
 (function () {
   'use strict';
   if (!matchMedia('(hover: none)').matches) return;
@@ -8,12 +9,19 @@
   var ticking = false;
   function pick() {
     ticking = false;
-    var mid = innerHeight / 2, best = null, d = 1e9;
+    var rows = [], mid = innerHeight / 2;
     tiles.forEach(function (t) {
-      var r = t.getBoundingClientRect(), dd = Math.abs(r.top + r.height / 2 - mid);
-      if (dd < d) { d = dd; best = t; }
+      var r = t.getBoundingClientRect(), row = rows[rows.length - 1];
+      if (!row || Math.abs(row.top - r.top) > 2) rows.push(row = { top: r.top, h: r.height, tiles: [] });
+      row.tiles.push(t);
     });
-    tiles.forEach(function (t) { t.classList.toggle('on', t === best); });
+    var best = 0, d = 1e9;
+    rows.forEach(function (row, i) {
+      var dd = Math.abs(row.top + row.h / 2 - mid);
+      if (dd < d) { d = dd; best = i; }
+    });
+    var row = rows[best], on = row.tiles[best % row.tiles.length];
+    tiles.forEach(function (t) { t.classList.toggle('on', t === on); });
   }
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(pick); } }
   addEventListener('scroll', req, { passive: true });
